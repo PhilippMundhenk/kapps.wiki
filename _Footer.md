@@ -1,3 +1,1 @@
-kapps Documentation
-License: MIT
-Website: https://github.com/PhilippMundhenk/kapps
+kapps Documentation, license: MIT, website: https://github.com/PhilippMundhenk/kapps
