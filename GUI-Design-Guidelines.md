@@ -15,6 +15,6 @@ All default kapps use [Material Design Icons](https://materialdesignicons.com/) 
 
 ## Buttons
 
-Do not use normal HTML buttons for your pages. Not only are these rendered in Windows 95 look, but also, when having multiple buttons on one page, the animation of the webbrowser, showing a button press is always shown on the last button on the page, no matter which button is pressed. This can be very confusing to the user.
+Do not use normal HTML buttons for your pages. Not only are these rendered in Windows 95 look, but also, when having multiple buttons on one page, the webbrowser button press animation is always shown on the last button on the page, no matter which button is pressed. This can be very confusing to the user.
 
 Instead, the basic CSS stylesheet in /core/res/basic.css provides a very basic button class that you can use to style your links by adding `class="button"` to their declaration. These are the buttons used e.g., in Installer, Uninstaller, and Notifications app.
