@@ -11,7 +11,7 @@ There is a very minimal CSS stylesheet provided in /core/res/base.css, which you
 
 ## Icons
 
-All default kapps use [Material Design Icons](https://materialdesignicons.com/)(MDI). These are excellent icons, in black and white, working perfectly on the E Ink display. Make sure to chose the right DPI for your application though. For Launcher icons, the included applications use a 96dpi icon with 144 by 144 pixels. You can find these on MDI, by downloading the "Icon Package" for "Android 5.x" and selecting the *_black_48dp.png from the drawable-xxhdpi folder.
+All default kapps use [Material Design Icons](https://materialdesignicons.com/) (MDI). These are excellent icons, in black and white, working perfectly on the E Ink display. Make sure to chose the right DPI for your application though. For Launcher icons, the included applications use a 96dpi icon with 144 by 144 pixels. You can find these on MDI, by downloading the "Icon Package" for "Android 5.x" and selecting the *_black_48dp.png from the drawable-xxhdpi folder.
 
 ## Buttons
 
