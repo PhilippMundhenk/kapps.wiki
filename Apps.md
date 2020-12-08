@@ -84,7 +84,7 @@ This is a common pattern. In testApp.html, you will find an HTML template to be 
 </html>
 ```
 
-Note the "$CONTENT$". This will be replaced later by testApp.py. Also note the stylesheet from /core/res/base.css. This is open to use by any application and is supposed to give them a somewhat unified look. See also [GUI Design Guidelines](GUIDesignGuidelines).
+Note the "$CONTENT$". This will be replaced later by testApp.py. Also note the stylesheet from /core/res/base.css. This is open to use by any application and is supposed to give them a somewhat unified look. See also [GUI Design Guidelines](GUI-Design-Guidelines).
 Also note the link in the first table cell linking to "/", this is a shortcut that is caught by kapps and redirected to the Launcher command.
 
 Now lets look at testApp.py:
